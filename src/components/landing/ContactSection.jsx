@@ -24,6 +24,7 @@ export default function ContactSection() {
     const [formData, setFormData] = useState({
         name: '',
         email: '',
+        phone: '',
         company: '',
         message: ''
     });
@@ -36,12 +37,12 @@ export default function ContactSection() {
             `New inquiry from ${formData.name}${formData.company ? ` (${formData.company})` : ''}`
         );
         const body = encodeURIComponent(
-            `Name: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company || 'N/A'}\n\n${formData.message}`
+            `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone || 'N/A'}\nCompany: ${formData.company || 'N/A'}\n\n${formData.message}`
         );
 
         window.location.href = `mailto:info@softwareplus.app?subject=${subject}&body=${body}`;
         setIsSubmitted(true);
-        setFormData({ name: '', email: '', company: '', message: '' });
+        setFormData({ name: '', email: '', phone: '', company: '', message: '' });
     };
 
     return (
@@ -118,17 +119,31 @@ export default function ContactSection() {
                                         </div>
                                     </div>
 
-                                    <div>
-                                        <label className="block font-medium text-[20px] leading-[24px] text-[#0F172A] mb-2">
-                                            Company / Organization
-                                        </label>
-                                        <input
-                                            type="text"
-                                            placeholder="Your company name"
-                                            value={formData.company}
-                                            onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                                            className="w-full h-[60px] bg-white border border-[#C2C0FF] rounded-[20px] px-[25px] text-[16px] leading-[19px] text-[#0F172A] placeholder-[#8F8F8F] focus:border-[#5A57FF] focus:outline-none transition-colors"
-                                        />
+                                    <div className="grid sm:grid-cols-2 gap-6">
+                                        <div>
+                                            <label className="block font-medium text-[20px] leading-[24px] text-[#0F172A] mb-2">
+                                                Company / Organization
+                                            </label>
+                                            <input
+                                                type="text"
+                                                placeholder="Your company name"
+                                                value={formData.company}
+                                                onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                                                className="w-full h-[60px] bg-white border border-[#C2C0FF] rounded-[20px] px-[25px] text-[16px] leading-[19px] text-[#0F172A] placeholder-[#8F8F8F] focus:border-[#5A57FF] focus:outline-none transition-colors"
+                                            />
+                                        </div>
+                                        <div>
+                                            <label className="block font-medium text-[20px] leading-[24px] text-[#0F172A] mb-2">
+                                                Cell Phone (optional)
+                                            </label>
+                                            <input
+                                                type="tel"
+                                                placeholder="(845) 555-1234"
+                                                value={formData.phone}
+                                                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                                                className="w-full h-[60px] bg-white border border-[#C2C0FF] rounded-[20px] px-[25px] text-[16px] leading-[19px] text-[#0F172A] placeholder-[#8F8F8F] focus:border-[#5A57FF] focus:outline-none transition-colors"
+                                            />
+                                        </div>
                                     </div>
 
                                     <div>
