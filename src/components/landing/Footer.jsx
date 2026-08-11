@@ -94,6 +94,8 @@ export default function Footer() {
                         <p className="text-white text-[16px] leading-[19px]">
                             {currentYear} Software Plus .All rights reserved
                         </p>
+                        <span className="text-white/60 text-[14px]">·</span>
+                        <a href="/privacy" className="text-white/80 text-[14px] underline hover:text-white">Privacy Policy</a>
                     </div>
                 </div>
             </div>

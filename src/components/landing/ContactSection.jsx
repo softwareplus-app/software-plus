@@ -151,7 +151,13 @@ export default function ContactSection() {
                                     >
                                         Send Message
                                     </button>
-                                </form>
+                                    <p className="text-xs opacity-60 leading-relaxed mt-4">
+        By submitting your contact information, you give SOFTWAREPLUS TECH INC. your written
+        consent to be contacted by email and SMS about your inquiry. Message &amp; data rates
+        may apply; message frequency varies. Reply STOP to opt out, HELP for help. See our{' '}
+        <a href="/privacy" className="underline">Privacy Policy</a>.
+    </p>
+</form>
                             )}
                         </div>
                     </motion.div>
