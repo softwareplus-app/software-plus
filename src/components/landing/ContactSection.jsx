@@ -214,7 +214,10 @@ export default function ContactSection() {
                                     </button>
                                     <p className="text-[13px] leading-[20px] text-[#6B6B7B] mt-4">
                                         By submitting this form, you agree that SOFTWAREPLUS TECH INC. may reply
-                                        to you by email about your inquiry. We never sell or share your
+                                        to you by email about your inquiry. If you provide a cell phone number
+                                        and check the consent box, you also agree to receive SMS messages from
+                                        us. Message and data rates may apply; message frequency varies. Reply
+                                        STOP to opt out, HELP for help. We never sell or share your
                                         information. See our{' '}
                                         <a href="/privacy" className="underline">Privacy Policy</a>.
                                     </p>
