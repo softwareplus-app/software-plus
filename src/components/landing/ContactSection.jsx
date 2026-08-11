@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import {
     Mail,
     MapPin,
@@ -26,9 +26,21 @@ export default function ContactSection() {
         email: '',
         phone: '',
         company: '',
-        message: ''
+        message: '',
+        smsConsent: false
     });
     const [isSubmitted, setIsSubmitted] = useState(false);
+
+    const hasPhone = formData.phone.trim() !== '';
+
+    // Clearing the number retracts the consent it was given for.
+    const handlePhoneChange = (value) => {
+        setFormData((prev) => ({
+            ...prev,
+            phone: value,
+            smsConsent: value.trim() === '' ? false : prev.smsConsent
+        }));
+    };
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -36,13 +48,16 @@ export default function ContactSection() {
         const subject = encodeURIComponent(
             `New inquiry from ${formData.name}${formData.company ? ` (${formData.company})` : ''}`
         );
+        const phoneLine = hasPhone
+            ? `Phone: ${formData.phone} (SMS consent given on web form)`
+            : 'Phone: N/A';
         const body = encodeURIComponent(
-            `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone || 'N/A'}\nCompany: ${formData.company || 'N/A'}\n\n${formData.message}`
+            `Name: ${formData.name}\nEmail: ${formData.email}\n${phoneLine}\nCompany: ${formData.company || 'N/A'}\n\n${formData.message}`
         );
 
         window.location.href = `mailto:info@softwareplus.app?subject=${subject}&body=${body}`;
         setIsSubmitted(true);
-        setFormData({ name: '', email: '', phone: '', company: '', message: '' });
+        setFormData({ name: '', email: '', phone: '', company: '', message: '', smsConsent: false });
     };
 
     return (
@@ -140,11 +155,42 @@ export default function ContactSection() {
                                                 type="tel"
                                                 placeholder="(845) 555-1234"
                                                 value={formData.phone}
-                                                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                                                onChange={(e) => handlePhoneChange(e.target.value)}
                                                 className="w-full h-[60px] bg-white border border-[#C2C0FF] rounded-[20px] px-[25px] text-[16px] leading-[19px] text-[#0F172A] placeholder-[#8F8F8F] focus:border-[#5A57FF] focus:outline-none transition-colors"
                                             />
                                         </div>
                                     </div>
+
+                                    <AnimatePresence initial={false}>
+                                        {hasPhone && (
+                                            <motion.div
+                                                key="sms-consent"
+                                                initial={{ opacity: 0, height: 0 }}
+                                                animate={{ opacity: 1, height: 'auto' }}
+                                                exit={{ opacity: 0, height: 0 }}
+                                                transition={{ duration: 0.25 }}
+                                                className="overflow-hidden"
+                                            >
+                                                <label className="flex gap-3 items-start bg-white border border-[#C2C0FF] rounded-[20px] p-5 cursor-pointer">
+                                                    <input
+                                                        type="checkbox"
+                                                        required
+                                                        checked={formData.smsConsent}
+                                                        onChange={(e) => setFormData({ ...formData, smsConsent: e.target.checked })}
+                                                        className="mt-[3px] w-[18px] h-[18px] shrink-0 accent-[#5A57FF] cursor-pointer"
+                                                    />
+                                                    <span className="text-[14px] leading-[22px] text-[#4A4A5A]">
+                                                        <span className="font-medium text-[#0F172A]">Text me about my inquiry.</span>{' '}
+                                                        I agree to receive SMS messages from SOFTWAREPLUS TECH INC. at the
+                                                        number above. Message &amp; data rates may apply; message frequency
+                                                        varies. Reply STOP to opt out, HELP for help. Consent is not a
+                                                        condition of purchase. See our{' '}
+                                                        <a href="/privacy" className="underline text-[#5A57FF]">Privacy Policy</a>.
+                                                    </span>
+                                                </label>
+                                            </motion.div>
+                                        )}
+                                    </AnimatePresence>
 
                                     <div>
                                         <label className="block font-medium text-[20px] leading-[24px] text-[#0F172A] mb-2">
@@ -166,12 +212,12 @@ export default function ContactSection() {
                                     >
                                         Send Message
                                     </button>
-                                    <p className="text-xs opacity-60 leading-relaxed mt-4">
-        By submitting your contact information, you give SOFTWAREPLUS TECH INC. your written
-        consent to be contacted by email and SMS about your inquiry. Message &amp; data rates
-        may apply; message frequency varies. Reply STOP to opt out, HELP for help. See our{' '}
-        <a href="/privacy" className="underline">Privacy Policy</a>.
-    </p>
+                                    <p className="text-[13px] leading-[20px] text-[#6B6B7B] mt-4">
+                                        By submitting this form, you agree that SOFTWAREPLUS TECH INC. may reply
+                                        to you by email about your inquiry. We never sell or share your
+                                        information. See our{' '}
+                                        <a href="/privacy" className="underline">Privacy Policy</a>.
+                                    </p>
 </form>
                             )}
                         </div>
