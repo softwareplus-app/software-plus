@@ -48,18 +48,18 @@ const steps = [
 export default function ProcessSection() {
     return (
         <section id="process" className="py-20 md:py-28 bg-[#F4F2FF]">
-            <div className="max-w-[1440px] mx-auto px-[139px]">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[139px]">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="text-center mb-16"
+                    className="text-center mb-10 lg:mb-16"
                 >
                     <span className="font-bold text-[20px] leading-[24px] text-[#5A57FF] mb-3 block">
                         OUR PROCESS
                     </span>
-                    <h2 className="font-extrabold text-[48px] leading-[58px] text-[#0F172A] mb-4">
+                    <h2 className="font-extrabold text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[48px] lg:leading-[58px] text-[#0F172A] mb-4">
                         How We{' '}
                         <span className="text-[#5A57FF]">Work</span>
                     </h2>
@@ -69,7 +69,7 @@ export default function ProcessSection() {
                 </motion.div>
 
                 {/* Process Steps */}
-                <div className="flex items-start justify-between relative">
+                <div className="flex flex-wrap justify-center gap-x-6 gap-y-10 lg:flex-nowrap lg:items-start lg:justify-between lg:gap-0 relative">
                     {steps.map((step, index) => (
                         <motion.div
                             key={index}
@@ -77,8 +77,7 @@ export default function ProcessSection() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
-                            className="text-center relative group cursor-pointer"
-                            style={{ width: '208px' }}
+                            className="text-center relative group cursor-pointer w-[calc(50%-12px)] sm:w-[calc(33.333%-16px)] lg:w-[208px]"
                         >
                             {/* Circle with icon */}
                             <div className="relative flex justify-center mb-4">

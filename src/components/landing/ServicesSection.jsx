@@ -91,18 +91,18 @@ const services = [
 export default function ServicesSection() {
     return (
         <section id="services" className="py-20 md:py-28 bg-[#F4F2FF]">
-            <div className="max-w-[1440px] mx-auto px-[100px]">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[100px]">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="text-center mb-16"
+                    className="text-center mb-10 lg:mb-16"
                 >
                     <span className="font-bold text-[20px] leading-[24px] text-[#5A57FF] mb-3 block">
                         OUR SERVICES
                     </span>
-                    <h2 className="font-extrabold text-[48px] leading-[58px] text-[#0F172A] mb-4">
+                    <h2 className="font-extrabold text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[48px] lg:leading-[58px] text-[#0F172A] mb-4">
                         What We{' '}
                         <span className="text-[#5A57FF]">Do</span>
                     </h2>

@@ -99,18 +99,18 @@ const reasons = [
 export default function WhyChooseUsSection() {
     return (
         <section className="bg-[#0F172A] rounded-[20px] py-20 md:py-24 relative overflow-hidden">
-            <div className="max-w-[1440px] mx-auto px-[87px] relative z-10">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[87px] relative z-10">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="text-center mb-16"
+                    className="text-center mb-10 lg:mb-16"
                 >
                     <span className="font-bold text-[20px] leading-[24px] text-white mb-3 block">
                         Built Different
                     </span>
-                    <h2 className="font-extrabold text-[48px] leading-[58px] text-white mb-4">
+                    <h2 className="font-extrabold text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[48px] lg:leading-[58px] text-white mb-4">
                         Why Choose{' '}
                         <span className="text-[#5A57FF]">Software Plus</span>
                     </h2>

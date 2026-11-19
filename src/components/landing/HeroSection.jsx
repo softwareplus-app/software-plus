@@ -11,17 +11,17 @@ export default function HeroSection() {
     };
 
     return (
-        <section id="home" className="relative pt-[155px] pb-20 overflow-hidden bg-[#F4F2FF]">
-            <div className="max-w-[1440px] mx-auto px-[90px]">
+        <section id="home" className="relative pt-[120px] lg:pt-[155px] pb-20 overflow-hidden bg-[#F4F2FF]">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[90px]">
                 <div className="flex items-center gap-12">
                     {/* Left side - Text */}
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.6 }}
-                        className="w-[620px] flex-shrink-0"
+                        className="w-full lg:w-[620px] lg:flex-shrink-0"
                     >
-                        <h1 className="font-black text-[64px] leading-[77px] text-black mb-6">
+                        <h1 className="font-black text-[40px] leading-[48px] sm:text-[52px] sm:leading-[62px] lg:text-[64px] lg:leading-[77px] text-black mb-6">
                             We Build{' '}
                             <span className="text-[#5A57FF]">Software</span>
                             <br />
@@ -33,12 +33,11 @@ export default function HeroSection() {
                             We design and build tailored software solutions for small businesses to automate processes,improve efficiency, and scale with confidence.
                         </p>
 
-                        <div className="flex flex-row gap-6">
+                        <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
                             {/* Primary CTA */}
                             <button
                                 onClick={scrollToContact}
-                                className="flex items-center justify-center px-[10px] py-[10px] bg-[#5A57FF] hover:bg-[#7B79FF] rounded-[40px] transition-colors"
-                                style={{ width: '210px', height: '48px' }}
+                                className="flex items-center justify-center w-full sm:w-[210px] h-[48px] px-[10px] py-[10px] bg-[#5A57FF] hover:bg-[#7B79FF] rounded-[40px] transition-colors"
                             >
                                 <span className="font-semibold text-[16px] leading-[19px] text-white">
                                     Start Your Project
@@ -48,8 +47,7 @@ export default function HeroSection() {
                             {/* Secondary CTA */}
                             <button
                                 onClick={scrollToServices}
-                                className="flex items-center justify-center px-[10px] py-[10px] border border-[#7B79FF] rounded-[40px] hover:bg-[#5A57FF]/5 transition-colors"
-                                style={{ width: '210px', height: '48px' }}
+                                className="flex items-center justify-center w-full sm:w-[210px] h-[48px] px-[10px] py-[10px] border border-[#7B79FF] rounded-[40px] hover:bg-[#5A57FF]/5 transition-colors"
                             >
                                 <span className="font-semibold text-[16px] leading-[19px] text-[#5A57FF]">
                                     Explore Services

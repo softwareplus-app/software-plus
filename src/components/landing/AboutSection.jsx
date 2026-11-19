@@ -33,6 +33,10 @@ const images = [
     { src: "/system-arch.png", alt: "System architecture" }
 ];
 
+// Collage positions from the 660x545 Figma frame, as percentages of the container.
+const x = (px) => `${(px / 660) * 100}%`;
+const y = (px) => `${(px / 545) * 100}%`;
+
 function ImagePlaceholder({ alt, className }) {
     return (
         <div className={`bg-gradient-to-br from-[#F4F2FF] to-[#E8E5FF] rounded-[20px] flex items-center justify-center border border-[#C2C0FF] ${className}`}>
@@ -48,9 +52,9 @@ function ImagePlaceholder({ alt, className }) {
 
 export default function AboutSection() {
     return (
-        <section className="py-20 md:py-28 bg-[#F4F2FF]">
-            <div className="max-w-[1440px] mx-auto px-[100px]">
-                <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <section className="py-20 md:py-28 bg-[#F4F2FF] overflow-x-clip">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[100px]">
+                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
                     {/* Left side - Text & Features */}
                     <motion.div
                         initial={{ opacity: 0, x: -20 }}
@@ -58,7 +62,7 @@ export default function AboutSection() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
                     >
-                        <h2 className="font-extrabold text-[48px] leading-[58px] text-[#0F172A] mb-10">
+                        <h2 className="font-extrabold text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[48px] lg:leading-[58px] text-[#0F172A] mb-10">
                             We Build Software
                             <br />
                             Around{' '}
@@ -90,23 +94,22 @@ export default function AboutSection() {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.6, delay: 0.2 }}
-                        className="relative"
-                        style={{ width: '660px', height: '545px' }}
+                        className="relative w-full aspect-[660/545] lg:w-[min(660px,calc(50vw_-_60px))]"
                     >
                         {/* Top-left: 263x263 */}
-                        <div className="absolute rounded-[20px] overflow-hidden" style={{ left: 0, top: 0, width: '263px', height: '263px' }}>
+                        <div className="absolute rounded-[20px] overflow-hidden" style={{ left: 0, top: 0, width: x(263), height: y(263) }}>
                             <img src={mobileDevImg} alt="Mobile development" className="w-full h-full object-cover" />
                         </div>
                         {/* Top-right: 349x233, offset 30px down */}
-                        <div className="absolute" style={{ left: '283px', top: '30px', width: '349px', height: '233px' }}>
+                        <div className="absolute" style={{ left: x(283), top: y(30), width: x(349), height: y(233) }}>
                             <img src="/global-reach.png" alt="Global reach" className="w-full h-full" />
                         </div>
                         {/* Bottom-left: 376x247 */}
-                        <div className="absolute rounded-[20px] overflow-hidden" style={{ left: '2px', top: '285px', width: '376px', height: '247px' }}>
+                        <div className="absolute rounded-[20px] overflow-hidden" style={{ left: x(2), top: y(285), width: x(376), height: y(247) }}>
                             <img src={securityImg} alt="Security" className="w-full h-full object-cover" />
                         </div>
                         {/* Bottom-right: 260x260 */}
-                        <div className="absolute" style={{ left: '400px', top: '285px', width: '260px', height: '260px' }}>
+                        <div className="absolute" style={{ left: x(400), top: y(285), width: x(260), height: y(260) }}>
                             <img src="/system-arch.png" alt="System architecture" className="w-full h-full" />
                         </div>
                     </motion.div>

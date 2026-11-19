@@ -33,7 +33,7 @@ export default function Navbar() {
                 className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-[27px] px-4"
             >
                 <div
-                    className="flex items-center bg-white border border-[#C2C0FF] rounded-[50px] px-[34px] py-[8px] gap-[146px] max-w-[1030px] w-full"
+                    className="flex items-center bg-white border border-[#C2C0FF] justify-between rounded-[50px] px-5 md:px-[34px] py-[8px] gap-4 lg:gap-[146px] max-w-[1030px] w-full"
                     style={{ height: '63px' }}
                 >
                     {/* Logo */}

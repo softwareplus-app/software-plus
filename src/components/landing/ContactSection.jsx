@@ -61,19 +61,19 @@ export default function ContactSection() {
     };
 
     return (
-        <section id="contact" className="py-20 md:py-28 bg-[#F4F2FF]">
-            <div className="max-w-[1440px] mx-auto px-[100px]">
+        <section id="contact" className="py-20 md:py-28 bg-[#F4F2FF] overflow-x-clip">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[100px]">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="text-center mb-14"
+                    className="text-center mb-10 lg:mb-14"
                 >
                     <span className="font-bold text-[20px] leading-[24px] text-[#5A57FF] mb-3 block">
                         GET IN TOUCH
                     </span>
-                    <h2 className="font-extrabold text-[48px] leading-[58px] text-[#0F172A] mb-4">
+                    <h2 className="font-extrabold text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[48px] lg:leading-[58px] text-[#0F172A] mb-4">
                         Let's Build Something{' '}
                         <span className="text-[#5A57FF]">Amazing</span>
                     </h2>
@@ -82,7 +82,7 @@ export default function ContactSection() {
                     </p>
                 </motion.div>
 
-                <div className="grid lg:grid-cols-[715px_1fr] gap-10 items-start">
+                <div className="grid xl:grid-cols-[715px_1fr] gap-10 items-start">
                     {/* Left side - Form */}
                     <motion.div
                         initial={{ opacity: 0, x: -20 }}
@@ -90,7 +90,7 @@ export default function ContactSection() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
                     >
-                        <div className="bg-[#F5F3FF] border border-[#C2C0FF] rounded-[20px] p-8">
+                        <div className="bg-[#F5F3FF] border border-[#C2C0FF] rounded-[20px] p-5 sm:p-8">
                             {isSubmitted ? (
                                 <div className="text-center py-12">
                                     <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-6">
