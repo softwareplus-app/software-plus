@@ -8,11 +8,11 @@ export default function InboxRailPrivacy() {
             <main className="max-w-3xl mx-auto px-6 py-16">
                 <Link to="/" className="text-sm underline opacity-70 hover:opacity-100">&larr; Back to Software Plus</Link>
                 <h1 className="text-3xl font-bold mt-6 mb-2">Inbox Rail Privacy Policy</h1>
-                <p className="text-sm opacity-60 mb-8">Last updated December 23, 2026</p>
+                <p className="text-sm opacity-60 mb-8">Last updated December 25, 2026</p>
                 <div className="space-y-5 leading-relaxed">
                     <p>Inbox Rail is a Chrome extension by SOFTWAREPLUS TECH INC. that shows your signed-in
-                    Gmail&trade; accounts in a sidebar. It reads only what it needs to show that sidebar, keeps it
-                    in your browser, and never sends it anywhere.</p>
+                    Gmail&trade; accounts in a sidebar. It reads only what it needs to show that sidebar, saves it
+                    in Chrome, and never sends it to us or to anyone else.</p>
 
                     <h2 className="text-xl font-semibold pt-4">What the extension reads</h2>
                     <ul className="list-disc pl-6 space-y-2">
@@ -26,16 +26,19 @@ export default function InboxRailPrivacy() {
                     Inbox Rail ignores them and never stores or shows them. It does not read the content of your
                     emails, your contacts or your password.</p>
                     <p>To find the profile pictures and label names, Inbox Rail loads each account's Gmail page in the
-                    background, normally once, and again when you open its settings (at most every 10 minutes). From
+                    background, normally once, and again when you open its settings (at most every 10 minutes). If it
+                    can't find a picture, it tries again about once a day. From
                     that page it takes only the picture's address and the label names and colors, and ignores
                     everything else. The pictures themselves load from Google, the same way they do in Gmail. You can
                     turn pictures off in the settings.</p>
 
                     <h2 className="text-xl font-semibold pt-4">Where it is kept</h2>
                     <p>The account list, unread counts, picture addresses, label names and colors, and your sidebar
-                    settings (order, colors, display names, chosen labels and folders, hidden accounts and width) are saved in Chrome's extension storage on your device. If you use
-                    Chrome sync, your sidebar settings may sync to your other computers through your Google account,
-                    like any other Chrome extension setting.</p>
+                    settings (order, colors, display names, chosen labels and folders, hidden accounts and width) are saved in Chrome's extension storage on your device.</p>
+                    <p>If you use Chrome sync, your sidebar settings may sync to your other computers through your
+                    Google account, like any other Chrome extension setting. Those settings include the email
+                    addresses of the accounts they apply to and the names of the labels you chose to show. Unread
+                    counts, picture addresses and the full list of your labels are not synced.</p>
 
                     <h2 className="text-xl font-semibold pt-4">What is shared</h2>
                     <p><strong>Nothing.</strong> Inbox Rail has no server, no analytics and no advertising. It does
@@ -46,7 +49,7 @@ export default function InboxRailPrivacy() {
                     <ul className="list-disc pl-6 space-y-2">
                         <li><strong>Access to mail.google.com:</strong> to show the sidebar inside Gmail and read each account's unread count, profile picture and labels.</li>
                         <li><strong>Storage:</strong> to remember your settings and the last unread counts.</li>
-                        <li><strong>Alarms:</strong> to refresh the unread counts once a minute.</li>
+                        <li><strong>Alarms:</strong> to refresh the unread counts about once a minute while Gmail is open.</li>
                     </ul>
 
                     <h2 className="text-xl font-semibold pt-4">Removing your data</h2>
