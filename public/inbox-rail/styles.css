@@ -91,7 +91,7 @@ li:before{content:counter(steps);position:absolute;left:0;background:#e9f2ff;col
 li p{margin-top:5px;font-size:1rem}
 #privacy{background:#f1f7ff}
 .privacy{display:flex;gap:43px;align-items:center;padding:72px 0;max-width:850px}
-.privacy a{display:inline-block;margin-top:18px;font-weight:700}
+.privacy a{display:inline-block;margin:18px 28px 0 0;font-weight:700}
 .shield{padding:25px;background:white;border-radius:32px;box-shadow:0 14px 40px #2563be18;line-height:0;transform:rotate(-7deg)}
 .faq{padding-top:100px}
 details{border-bottom:1px solid var(--line)}
