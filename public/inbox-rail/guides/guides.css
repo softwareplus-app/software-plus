@@ -26,6 +26,7 @@
 .cta strong{font-size:1.25rem;letter-spacing:-.03em}
 .guide .cta p{margin:4px 0 0;font-size:1rem}
 .cta .btn{flex-shrink:0}
+.guide article .cards{display:grid;padding:0;list-style:none}
 .cards{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
 .guide .cards li{display:block;margin:0;padding:0}
 .guide .cards li:before{content:none}
@@ -33,4 +34,4 @@
 .cards a:hover{border-color:var(--blue)}
 .cards strong{display:block;font-size:1.12rem;letter-spacing:-.02em;line-height:1.35}
 .cards span{display:block;color:var(--grey);font-size:1rem;margin-top:5px}
-@media(max-width:640px){.guide{padding-top:20px}.guide table{min-width:0}.guide thead{display:none}.guide tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.guide td{display:block;border:0;padding:0 0 3px}.guide td:first-child{font-weight:700;font-size:1.06rem}.guide td:nth-child(2):before{content:"Best for: ";color:var(--ink);font-weight:700}.guide td:nth-child(3):before{content:"The catch: ";color:var(--ink);font-weight:700}.guide .cta{display:block;padding:22px}.cta .btn{margin-top:18px}}
+@media(max-width:640px){.guide{padding-top:20px}.guide table{min-width:0}.guide thead{display:none}.guide tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.guide td{display:block;border:0;padding:0 0 3px}.guide td:first-child{font-weight:700;font-size:1.06rem}.guide td[data-l]:before{content:attr(data-l) ": ";color:var(--ink);font-weight:700}.guide .cta{display:block;padding:22px}.cta .btn{margin-top:18px}}

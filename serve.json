@@ -1,17 +1,18 @@
 {
   "trailingSlash": false,
-  "rewrites": [
-    { "source": "/inbox-rail", "destination": "/inbox-rail/index.html" },
-    { "source": "/inbox-rail/guides", "destination": "/inbox-rail/guides/index.html" },
-    { "source": "/inbox-rail/guides/manage-multiple-gmail-accounts", "destination": "/inbox-rail/guides/manage-multiple-gmail-accounts.html" },
-    { "source": "/inbox-rail/guides/switch-between-gmail-accounts", "destination": "/inbox-rail/guides/switch-between-gmail-accounts.html" },
-    { "source": "/inbox-rail/guides/gmail-check-mail-from-other-accounts", "destination": "/inbox-rail/guides/gmail-check-mail-from-other-accounts.html" },
-    { "source": "!/inbox-rail/{index.html,guides/*.html}", "destination": "/index.html" }
-  ],
+  "directoryListing": false,
   "headers": [
+    {
+      "source": "assets/**",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
     {
       "source": "inbox-rail/assets/**",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    },
+    {
+      "source": "inbox-rail/**/*.@(css|js)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=600" }]
     }
   ]
 }

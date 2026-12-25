@@ -35,8 +35,7 @@ const buttons=accounts.map(([name,letter,color,count],i)=>{
  const b=document.createElement('button');
  b.className='acct';
  b.title='Show '+name+' inbox';
- b.setAttribute('aria-label',name+', '+count+' unread');
- b.innerHTML='<span class="avatar" style="background:'+color+'">'+letter+'</span><span class="name">'+name+'</span><span class="badge">'+count+'</span>';
+ b.innerHTML='<span class="avatar" style="background:'+color+'" aria-hidden="true">'+letter+'</span><span class="name">'+name+'</span><span class="badge">'+count+'<span class="sr"> unread</span></span>';
  b.onclick=()=>show(i);
  $('#accounts').append(b);
  return b;

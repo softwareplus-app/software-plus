@@ -98,19 +98,19 @@ export default function AboutSection() {
                     >
                         {/* Top-left: 263x263 */}
                         <div className="absolute rounded-[20px] overflow-hidden" style={{ left: 0, top: 0, width: x(263), height: y(263) }}>
-                            <img src={mobileDevImg} alt="Mobile development" className="w-full h-full object-cover" />
+                            <img loading="lazy" decoding="async" src={mobileDevImg} alt="Mobile development" className="w-full h-full object-cover" />
                         </div>
                         {/* Top-right: 349x233, offset 30px down */}
                         <div className="absolute" style={{ left: x(283), top: y(30), width: x(349), height: y(233) }}>
-                            <img src="/global-reach.png" alt="Global reach" className="w-full h-full" />
+                            <img loading="lazy" decoding="async" src="/global-reach.png" alt="Global reach" className="w-full h-full" />
                         </div>
                         {/* Bottom-left: 376x247 */}
                         <div className="absolute rounded-[20px] overflow-hidden" style={{ left: x(2), top: y(285), width: x(376), height: y(247) }}>
-                            <img src={securityImg} alt="Security" className="w-full h-full object-cover" />
+                            <img loading="lazy" decoding="async" src={securityImg} alt="Security" className="w-full h-full object-cover" />
                         </div>
                         {/* Bottom-right: 260x260 */}
                         <div className="absolute" style={{ left: x(400), top: y(285), width: x(260), height: y(260) }}>
-                            <img src="/system-arch.png" alt="System architecture" className="w-full h-full" />
+                            <img loading="lazy" decoding="async" src="/system-arch.png" alt="System architecture" className="w-full h-full" />
                         </div>
                     </motion.div>
                 </div>

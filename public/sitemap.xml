@@ -2,10 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.softwareplus.app/</loc></url>
   <url><loc>https://www.softwareplus.app/inbox-rail</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://www.softwareplus.app/inbox-rail/privacy</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/alternatives</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/alternatives/shift</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/alternatives/kiwi-for-gmail</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/alternatives/wavebox</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.softwareplus.app/inbox-rail/guides</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.softwareplus.app/inbox-rail/guides/manage-multiple-gmail-accounts</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.softwareplus.app/inbox-rail/guides/switch-between-gmail-accounts</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.softwareplus.app/inbox-rail/guides/gmail-check-mail-from-other-accounts</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/guides/outlook-style-sidebar-in-gmail</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/guides/gmail-unread-count-multiple-accounts</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.softwareplus.app/inbox-rail/privacy</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.softwareplus.app/privacy</loc></url>
 </urlset>

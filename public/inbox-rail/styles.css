@@ -76,7 +76,7 @@ aside{position:relative;width:220px;flex-shrink:0;background:#fff;border-right:1
 .msg .ico{color:#93a1b4;width:17px}
 .msg .from{width:25%;overflow:hidden;text-overflow:ellipsis}
 .subject{flex:1;text-overflow:ellipsis;overflow:hidden}
-.subject span{font-weight:400;color:#67758b}
+.subject span{font-weight:400;color:#56647a}
 .unread{background:#fff;font-weight:700}
 .msg time{font-size:.77rem}
 .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -134,3 +134,12 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:385px){.sky{top:106px}}
 @media(max-width:420px){.actions{flex-direction:column;gap:6px}.actions .watch{background:transparent;box-shadow:none;border:0;min-height:42px;height:42px}.watch span{display:inline}.preview{margin-top:22px}}
+.lead .facts,.last .facts{font-size:.95rem;margin:16px auto 0;color:var(--grey);letter-spacing:-.01em}
+.views.wrap{max-width:1020px;padding:0 0 100px}
+.views h2{max-width:16em}
+.views>div{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:34px}
+.views figure{margin:0}
+.views img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:16px}
+.views figcaption{color:var(--grey);margin-top:14px;line-height:1.55}
+.views strong{color:var(--ink)}
+@media(max-width:820px){.views.wrap{padding-bottom:60px}.views>div{grid-template-columns:1fr;gap:30px;margin-top:26px}}

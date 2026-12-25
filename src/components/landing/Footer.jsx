@@ -88,6 +88,14 @@ export default function Footer() {
                                     Inbox Rail for Gmail
                                 </a>
                             </li>
+                            <li>
+                                <a
+                                    href="/inbox-rail/guides"
+                                    className="font-medium text-[16px] leading-[19px] text-[#818181] hover:text-[#5A57FF] transition-colors"
+                                >
+                                    Gmail Guides
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>

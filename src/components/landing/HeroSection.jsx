@@ -65,7 +65,8 @@ export default function HeroSection() {
                         style={{ width: '685px', height: '457px' }}
                     >
                         <img
-                            src="/hero-illustration.png"
+                            src="/hero-illustration.webp"
+                            loading="lazy"
                             alt="Software development illustration"
                             className="w-full h-full object-contain"
                             onError={(e) => {
