@@ -1,12 +1,16 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect } from 'react';
 
 // Privacy policy for the Inbox Rail Chrome extension (linked from its Chrome Web Store listing).
 export default function InboxRailPrivacy() {
+    useEffect(() => {
+        const previous = document.title;
+        document.title = 'Inbox Rail Privacy Policy | SoftwarePlus';
+        return () => { document.title = previous; };
+    }, []);
     return (
         <div className="min-h-screen bg-background">
             <main className="max-w-3xl mx-auto px-6 py-16">
-                <Link to="/" className="text-sm underline opacity-70 hover:opacity-100">&larr; Back to Software Plus</Link>
+                <a href="/inbox-rail" className="text-sm underline opacity-70 hover:opacity-100">&larr; Back to Inbox Rail</a>
                 <h1 className="text-3xl font-bold mt-6 mb-2">Inbox Rail Privacy Policy</h1>
                 <p className="text-sm opacity-60 mb-8">Last updated December 25, 2026</p>
                 <div className="space-y-5 leading-relaxed">

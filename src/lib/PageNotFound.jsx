@@ -1,8 +1,18 @@
+import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 export default function PageNotFound() {
     const location = useLocation();
     const pageName = location.pathname.substring(1);
+
+    // Unknown addresses are served with status 200, so ask search engines not to index them.
+    useEffect(() => {
+        const meta = document.createElement('meta');
+        meta.name = 'robots';
+        meta.content = 'noindex';
+        document.head.append(meta);
+        return () => meta.remove();
+    }, []);
 
     return (
         <div className="min-h-screen flex items-center justify-center p-6 bg-slate-50">

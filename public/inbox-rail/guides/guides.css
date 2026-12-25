@@ -1,0 +1,36 @@
+.guide{max-width:760px;width:88%;margin:auto;padding:34px 0 72px;overflow-wrap:break-word}
+.guide h1{font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.1;letter-spacing:-.05em;text-wrap:balance;max-width:none;margin:0}
+.guide h2{font-size:clamp(1.5rem,3vw,1.9rem);line-height:1.2;letter-spacing:-.04em;margin:52px 0 14px;scroll-margin-top:24px}
+.guide h3{font-size:1.18rem;margin:30px 0 8px}
+.guide p,.guide li,.guide td,.guide th{font-size:1.06rem;line-height:1.65;color:#33445f;letter-spacing:0}
+.guide p{margin:0 0 18px;max-width:none}
+.guide article strong{color:var(--ink)}
+.guide .crumbs{font-size:.92rem;margin-bottom:26px}
+.guide .by{font-size:.94rem;color:var(--grey);margin:16px 0 32px}
+.guide .intro{font-size:1.18rem;color:var(--ink)}
+.guide h1+.intro{margin-top:18px}
+.guide article ul,.guide article ol{display:block;list-style-position:outside;padding-left:24px;margin:0 0 22px;counter-reset:none}
+.guide article ul{list-style-type:disc}.guide article ol{list-style-type:decimal}
+.guide article li{display:list-item;margin:0 0 9px;padding:0;border:0}
+.guide article li:before{content:none}
+.guide code,.guide kbd{font:.92em ui-monospace,Menlo,Consolas,monospace;background:#edf3fc;border-radius:6px;padding:2px 7px;color:var(--ink)}
+.tablewrap{overflow-x:auto;margin:30px 0}
+.guide table{border-collapse:collapse;width:100%;min-width:520px}
+.guide th{text-align:left;color:var(--ink)}
+.guide td,.guide th{font-size:.98rem;line-height:1.45;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.guide figure{margin:30px 0}
+.guide figure img{width:100%;height:auto;display:block;border-radius:14px}
+.guide figcaption{font-size:.9rem;color:var(--grey);margin-top:9px}
+.guide .note{background:#f0f6ff;border-radius:14px;padding:18px 22px;margin:34px 0 0}
+.guide .cta{display:flex;align-items:center;justify-content:space-between;gap:24px;width:auto;overflow:visible;border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin:52px 0 0;background:#fff}
+.cta strong{font-size:1.25rem;letter-spacing:-.03em}
+.guide .cta p{margin:4px 0 0;font-size:1rem}
+.cta .btn{flex-shrink:0}
+.cards{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.guide .cards li{display:block;margin:0;padding:0}
+.guide .cards li:before{content:none}
+.cards a{display:block;border:1px solid var(--line);border-radius:16px;padding:20px 24px;text-decoration:none;color:var(--ink)}
+.cards a:hover{border-color:var(--blue)}
+.cards strong{display:block;font-size:1.12rem;letter-spacing:-.02em;line-height:1.35}
+.cards span{display:block;color:var(--grey);font-size:1rem;margin-top:5px}
+@media(max-width:640px){.guide{padding-top:20px}.guide table{min-width:0}.guide thead{display:none}.guide tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.guide td{display:block;border:0;padding:0 0 3px}.guide td:first-child{font-weight:700;font-size:1.06rem}.guide td:nth-child(2):before{content:"Best for: ";color:var(--ink);font-weight:700}.guide td:nth-child(3):before{content:"The catch: ";color:var(--ink);font-weight:700}.guide .cta{display:block;padding:22px}.cta .btn{margin-top:18px}}

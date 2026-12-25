@@ -2,7 +2,11 @@
   "trailingSlash": false,
   "rewrites": [
     { "source": "/inbox-rail", "destination": "/inbox-rail/index.html" },
-    { "source": "!/inbox-rail/index.html", "destination": "/index.html" }
+    { "source": "/inbox-rail/guides", "destination": "/inbox-rail/guides/index.html" },
+    { "source": "/inbox-rail/guides/manage-multiple-gmail-accounts", "destination": "/inbox-rail/guides/manage-multiple-gmail-accounts.html" },
+    { "source": "/inbox-rail/guides/switch-between-gmail-accounts", "destination": "/inbox-rail/guides/switch-between-gmail-accounts.html" },
+    { "source": "/inbox-rail/guides/gmail-check-mail-from-other-accounts", "destination": "/inbox-rail/guides/gmail-check-mail-from-other-accounts.html" },
+    { "source": "!/inbox-rail/{index.html,guides/*.html}", "destination": "/index.html" }
   ],
   "headers": [
     {
