@@ -79,6 +79,15 @@ export default function Footer() {
                                     </button>
                                 </li>
                             ))}
+                            <li>
+                                {/* Plain link: this page is static (public/inbox-rail), not a React route */}
+                                <a
+                                    href="/inbox-rail"
+                                    className="font-medium text-[16px] leading-[19px] text-[#818181] hover:text-[#5A57FF] transition-colors"
+                                >
+                                    Inbox Rail for Gmail
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>

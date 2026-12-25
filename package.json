@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "npx serve dist -s -l tcp://0.0.0.0:${PORT:-3000}",
+    "start": "npx serve@14.2.8 dist -c ../serve.json -l tcp://0.0.0.0:${PORT:-3000}",
     "lint": "eslint . --quiet",
     "lint:fix": "eslint . --fix"
   },

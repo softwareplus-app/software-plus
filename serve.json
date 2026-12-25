@@ -1,0 +1,13 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/inbox-rail", "destination": "/inbox-rail/index.html" },
+    { "source": "!/inbox-rail/index.html", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "inbox-rail/assets/**",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    }
+  ]
+}
