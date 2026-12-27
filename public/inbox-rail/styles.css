@@ -136,7 +136,8 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:420px){.actions{flex-direction:column;gap:6px}.actions .watch{background:transparent;box-shadow:none;border:0;min-height:42px;height:42px}.watch span{display:inline}.preview{margin-top:22px}}
 .lead .facts,.last .facts{font-size:.95rem;margin:16px auto 0;color:var(--grey);letter-spacing:-.01em}
 .views.wrap{max-width:1020px;padding:0 0 100px}
-.views h2{max-width:16em}
+.views h2{max-width:18em}
+.views>p{max-width:40em;margin:16px 0 0;color:var(--grey);line-height:1.6}
 .views>div{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:34px}
 .views figure{margin:0}
 .views img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:16px}
